@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="pl" class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NewPrompt Night Shift — Edycja 1</title>
+    <meta
+      name="description"
+      content="NewPrompt Night Shift — Edycja 1. Nocne warsztaty projektowania Fusion 360 pod druk 3D (FDM). Ucz się po zmroku, twórz na krawędzi."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/style.css" />
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"
+      integrity="sha512-Uy+7NhBM9DWW3rtkCnqzirSolFFIZF5jfXEbnY1r83DNCDOr3LxaVTm160exa1Jt/EhVsaMNi2fLZKHU8xmIRA=="
+      crossorigin="anonymous"
+      defer
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/dist/phosphor-icons.min.js"
+      integrity="sha384-YGGO+YPqUI50gNbALhkqDxq4b5uxnELjfpJS+cTIG+10c3YzX6hBLzQzP7ckoroD"
+      crossorigin="anonymous"
+      defer
+    ></script>
+    <script src="js/scroll-reveal.js" defer></script>
+    <script src="js/bg-canvas.js" defer></script>
+    <script src="js/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Przejdź do treści</a>
+    <div id="preloader" role="status" aria-live="polite">
+      <div class="preloader__glow"></div>
+      <p class="preloader__label">Ładowanie nocnej zmiany…</p>
+    </div>
+    <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+      <div class="nav-wrap">
+        <a href="#hero" class="brand">
+          <img
+            src="assets/logo.png"
+            alt="Logo NewPrompt"
+            width="48"
+            height="48"
+            loading="lazy"
+          />
+          <span>NewPrompt Night Shift</span>
+        </a>
+        <nav class="nav" aria-label="Główna nawigacja">
+          <button class="nav__toggle" aria-expanded="false" aria-controls="primary-nav">
+            <i class="ph ph-list"></i>
+            <span class="visually-hidden">Menu</span>
+          </button>
+          <ul id="primary-nav">
+            <li><a href="#about">O wydarzeniu</a></li>
+            <li><a href="#agenda">Agenda</a></li>
+            <li><a href="#audience">Dla kogo?</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#footer">Kontakt</a></li>
+            <li>
+              <a
+                class="link-pill"
+                data-action="cta"
+                href="https://forms.gle/cUjwVgfyPRGMRGdf6"
+                target="_blank"
+                rel="noopener"
+              >
+                Zapisz się
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section id="hero" class="section hero">
+        <div class="hero__content">
+          <div class="hero__eyebrow reveal">NewPrompt Night Shift</div>
+          <h1 class="hero__title reveal">
+            NewPrompt Night Shift — Edycja 1
+          </h1>
+          <p class="hero__tagline reveal">
+            Ucz się po zmroku. Twórz na krawędzi.
+          </p>
+          <p class="hero__subtitle reveal">
+            Projektowanie we Fusion 360 pod druk 3D (FDM). Live online + zadania domowe.
+          </p>
+          <p class="hero__subtitle reveal">
+              Wpisowe: 150 zł
+              Po ukończeniu otrzymasz certyfikat potwierdzony przez Politechnikę Krakowską — dla tych, którzy działają po zmroku i chcą więcej niż inni.
+          </p>
+          <div class="hero__cta reveal" data-parallax>
+            <button class="btn btn--primary" data-action="cta">
+              Wejdź do Nocnej Zmiany
+            </button>
+          </div>
+          <div class="countdown reveal" aria-live="polite">
+            <p class="countdown__label">Do startu zostało</p>
+            <div class="countdown__grid" role="group" aria-label="Odliczanie do 17 listopada 2025, 21:00">
+              <div class="countdown__cell">
+                <span class="countdown__value" data-count="days">00</span>
+                <span class="countdown__unit">dni</span>
+              </div>
+              <div class="countdown__cell">
+                <span class="countdown__value" data-count="hours">00</span>
+                <span class="countdown__unit">godz.</span>
+              </div>
+              <div class="countdown__cell">
+                <span class="countdown__value" data-count="minutes">00</span>
+                <span class="countdown__unit">min</span>
+              </div>
+              <div class="countdown__cell">
+                <span class="countdown__value" data-count="seconds">00</span>
+                <span class="countdown__unit">sek</span>
+              </div>
+            </div>
+            <p class="countdown__status" data-count="status"></p>
+          </div>
+          <div class="hero__scroll-indicator reveal">
+            <span>Przewiń</span>
+            <i class="ph ph-arrow-fat-down"></i>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section section--panel reveal" aria-labelledby="about-title">
+        <div class="section__inner">
+          <div class="section__intro">
+            <div class="section__header">
+              <span class="pill pill--accent"><i class="ph ph-moon-stars"></i> O wydarzeniu</span>
+              <h2 id="about-title">Cyfrowy sen twórców</h2>
+            </div>
+            <p class="section__lead">
+              Live’owe sesje NewPrompt Night Shift prowadzą Cię przez kompletny proces od pierwszego szkicu
+              do parametrycznego projektu gotowego pod druk FDM. Pracujemy wieczorami na Fusion 360,
+              pokazujemy workflow krok po kroku i zostawiamy Ci checklisty oraz zadania, abyś mógł
+              testować pomysły poza godziną zajęć. Wchodzisz z ciekawością – wychodzisz z funkcjonalnym modelem
+              i planem na kolejne wydruki.
+            </p>
+          </div>
+          <div class="grid grid--usp">
+            <article class="card">
+              <i class="ph ph-cloud-moon card__icon"></i>
+              <h3>Nocny vibe</h3>
+              <p>Wspólny rytm nocnej zmiany, kreatywność na wysokich obrotach i skupienie bez rozpraszaczy dnia.</p>
+            </article>
+            <article class="card">
+              <i class="ph ph-cube card__icon"></i>
+              <h3>Fusion 360 → FDM</h3>
+              <p>Praktyczne ćwiczenia pod rzeczywisty druk FDM, od parametrów po gotowy export.</p>
+            </article>
+            <article class="card">
+              <i class="ph ph-code card__icon"></i>
+              <h3>Zero back-endu</h3>
+              <p>Cała uwaga poświęcona na 100% kreacji — skupiamy się na designie i workflow.</p>
+            </article>
+            <article class="card">
+              <i class="ph ph-user-switch card__icon"></i>
+              <h3>Mentoring on-demand</h3>
+              <p>Wsparcie ekspertów w trakcie sesji — pytasz, pokazujesz, iterujesz.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="agenda" class="section reveal" aria-labelledby="agenda-title">
+        <div class="section__inner">
+          <div class="section__header">
+            <span class="pill pill--accent"><i class="ph ph-calendar"></i> Agenda nocy</span>
+            <h2 id="agenda-title">17–21 listopada 2025 · codziennie 21:00 CET · 60 minut live</h2>
+          </div>
+          <div class="grid grid--agenda">
+            <article class="card card--agenda">
+              <header>
+                <p class="card__meta">Dzień 1 · 17.11</p>
+                <h3>Wprowadzenie i fundamenty modelowania</h3>
+              </header>
+              <ul class="card__list">
+                <li>Interfejs Fusion 360: workspace, timeline, zarządzanie projektem.</li>
+                <li>Szkice 2D — constraints, wymiarowanie i kontrola geometrii.</li>
+                <li>Bryły bazowe: extrude, revolve, hole, fillet, chamfer.</li>
+                <li>Zadanie: zaprojektuj brelok lub element bazowy.</li>
+              </ul>
+              <p class="card__foot">Efekt: kompletny model startowy gotowy na parametryzację.</p>
+            </article>
+            <article class="card card--agenda">
+              <header>
+                <p class="card__meta">Dzień 2 · 18.11</p>
+                <h3>Od szkicu do obiektu — zasady pod FDM</h3>
+              </header>
+              <ul class="card__list">
+                <li>Geometrie przyjazne FDM: kąty, mosty, podpory, grubości.</li>
+                <li>Parametryzacja: zmienne, relacje i kontrola zmian.</li>
+                <li>Projektujemy organizer/uchwyt z myślą o druku.</li>
+                <li>Zadanie: stwórz użyteczny element biurowy.</li>
+              </ul>
+              <p class="card__foot">Efekt: parametryczny model zoptymalizowany pod druk FDM.</p>
+            </article>
+            <article class="card card--agenda">
+              <header>
+                <p class="card__meta">Dzień 3 · 19.11</p>
+                <h3>Łączenia, gwinty i ruchome elementy</h3>
+              </header>
+              <ul class="card__list">
+                <li>Press-fit, snap-fit, gwinty wewnętrzne i zewnętrzne.</li>
+                <li>Zawiasy, prowadnice, osie — projektowanie ruchu.</li>
+                <li>Analiza tolerancji i testy pasowania.</li>
+                <li>Zadanie: zaprojektuj mini zawias lub moduł ruchomy.</li>
+              </ul>
+              <p class="card__foot">Efekt: dwa współpracujące elementy gotowe do wydruku.</p>
+            </article>
+            <article class="card card--agenda">
+              <header>
+                <p class="card__meta">Dzień 4 · 20.11</p>
+                <h3>Optymalizacja i przygotowanie do druku</h3>
+              </header>
+              <ul class="card__list">
+                <li>Inspect, Interference — audyt geometrii przed eksportem.</li>
+                <li>Redukcja masy: shell, cutouts, lattice.</li>
+                <li>Eksport STL/3MF, orientacja i skala modelu.</li>
+                <li>Podstawy slicerów: Orca, Bambu Studio, PrusaSlicer.</li>
+              </ul>
+              <p class="card__foot">Efekt: poprawny plik STL gotowy do dalszej obróbki.</p>
+            </article>
+            <article class="card card--agenda">
+              <header>
+                <p class="card__meta">Dzień 5 · 21.11</p>
+                <h3>Projekt końcowy i pokaz uczestników</h3>
+              </header>
+              <ul class="card__list">
+                <li>Podsumowanie tygodnia i dobre praktyki workflow.</li>
+                <li>Przegląd modeli uczestników + feedback live.</li>
+                <li>Eksport finalny, podpis modelu i plan iteracji.</li>
+                <li>Zapowiedź styczniowej edycji poświęconej drukowi.</li>
+              </ul>
+              <p class="card__foot">Efekt: kompletny projekt gotowy do wydruku i dalszych iteracji.</p>
+            </article>
+          </div>
+          <p class="section__note">Szkolenie z druku 3D to osobna edycja w styczniu 2026.</p>
+        </div>
+      </section>
+
+      <section id="audience" class="section reveal" aria-labelledby="audience-title">
+        <div class="section__inner">
+          <div class="section__header">
+            <span class="pill pill--accent"><i class="ph ph-target"></i> Dla kogo?</span>
+            <h2 id="audience-title">Wejdź, jeśli noc to Twoja pora</h2>
+          </div>
+          <div class="grid grid--audience">
+            <article class="card card--audience">
+              <i class="ph ph-graduation-cap card__icon"></i>
+              <h3>Studenci</h3>
+              <p>Politechniki, sztuka, product design — zdobywaj praktykę CAD po godzinach zajęć.</p>
+            </article>
+            <article class="card card--audience">
+              <i class="ph ph-chalkboard-teacher card__icon"></i>
+              <h3>Edukatorzy</h3>
+              <p>Nauczyciele i trenerzy, którzy chcą pokazywać Fusion 360 w świeżej, nocnej odsłonie.</p>
+            </article>
+            <article class="card card--audience">
+              <i class="ph ph-wrench card__icon"></i>
+              <h3>Makerzy </h3>
+              <p>Budujesz swoje projekty DIY? Uporządkuj workflow pod druk FDM i prototypy.</p>
+            </article>
+            <article class="card card--audience">
+              <i class="ph ph-cpu card__icon"></i>
+              <h3>Inżynierowie</h3>
+              <p>Hardware, AI, R&amp;D — nocna zmiana sprzyja iteracjom i eksperymentom.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="section section--panel reveal" aria-labelledby="faq-title">
+        <div class="section__inner">
+          <div class="section__header">
+            <span class="pill pill--accent"><i class="ph ph-question"></i> FAQ</span>
+            <h2 id="faq-title">Najczęściej zadawane pytania</h2>
+          </div>
+          <div class="accordion">
+            <details>
+              <summary>Czy muszę znać Fusion 360 wcześniej?</summary>
+              <p>Nie. Zaczynamy od podstaw workflow, a tempo dostosowujemy do uczestników.</p>
+            </details>
+            <details>
+              <summary>Jakie materiały dostanę po wydarzeniu?</summary>
+              <p>Checklisty PDF, wszystkie omawiane modele (.f3d) oraz zadania domowe w jednym folderze Google Drive.</p>
+            </details>
+            <details>
+              <summary>Czy potrzebuję konta Autodesk?</summary>
+              <p>Tak, darmowe konto Autodesk jest wymagane do aktywacji licencji edukacyjnej lub trial.</p>
+            </details>
+            <details>
+              <summary>Jaki komputer wystarczy?</summary>
+              <p>Laptop z Windows lub macOS, minimum 8 GB RAM i dedykowaną kartą graficzną.</p>
+            </details>
+            <details>
+              <summary>Czy mogę dołączyć tylko na wybrane dni?</summary>
+              <p>Tak, sesje są modułowe, ale zachęcamy do pełnego udziału dla ciągłości projektu.</p>
+            </details>
+            <details>
+              <summary>Czy będzie certyfikat uczestnictwa?</summary>
+              <p>Otrzymasz cyfrowy certyfikat sygnowany Politechniką Krakowską z potwierdzeniem ukończenia NewPrompt Night Shift.</p>
+            </details>
+          </div>
+          <div class="materials">
+            <span class="pill pill--accent"><i class="ph ph-package"></i> Materiały dodatkowe</span>
+            <div class="materials__grid">
+              <article class="materials__card">
+                <h3>Checklisty PDF</h3>
+                <p>„10 zasad projektowania pod FDM” i „Shortcuty Fusion 360” pomagają utrzymać tempo iteracji.</p>
+              </article>
+              <article class="materials__card">
+                <h3>Biblioteka plików .f3d</h3>
+                <p>Gotowe projekty z sesji – analizuj timeline, zmieniaj parametry, ucz się na realnych przykładach.</p>
+              </article>
+              <article class="materials__card">
+                <h3>Folder Google Drive</h3>
+                <p>Zadania domowe i dodatkowe ćwiczenia, do których wrócisz po nocnej zmianie.</p>
+              </article>
+            </div>
+            <div class="materials__summary">
+              <h3>Po ukończeniu szkolenia:</h3>
+              <ul>
+                <li>Projektujesz kompletne modele 3D we Fusion 360.</li>
+                <li>Świadomie planujesz druk FDM i unikasz typowych błędów.</li>
+                <li>Przygotowujesz poprawne pliki STL/3MF i wprowadzasz optymalizacje.</li>
+                <li>Masz własny funkcjonalny projekt gotowy do wydruku i dalszego prototypowania.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="footer" class="site-footer reveal" aria-labelledby="footer-title">
+      <div class="section__inner footer__inner">
+        <div class="footer__headline">
+          <span class="pill pill--accent"><i class="ph ph-plug-charging"></i> Partnerzy &amp; Kontakt</span>
+          <h2 id="footer-title">Koniec nocy? Zostajemy w kontakcie.</h2>
+          <p>Razem tworzymy kolejne iteracje Nocnej Zmiany. Zgłoś partnerstwo albo napisz, jeśli chcesz poprowadzić następną edycję.</p>
+        </div>
+        <div class="footer__grid">
+          <article class="footer-card footer-card--partner">
+            <h3>Partner strategiczny</h3>
+            <p>NewPromptAI dostarcza narzędzia, mentoring i inspiracje łączące AI, design oraz nocne hackowanie.</p>
+            <a class="footer-card__link" href="https://www.newpromptai.pl" target="_blank" rel="noopener">
+              <i class="ph ph-globe"></i> Odwiedź NewPromptAI.pl
+            </a>
+          </article>
+          <article class="footer-card footer-card--contact">
+            <h3>Złap nas nocą</h3>
+            <ul class="footer-list">
+              <li>
+                <i class="ph ph-envelope-simple"></i>
+                <a href="mailto:hello@newpromptnightshift.pl">hello@newpromptnightshift.pl</a>
+              </li>
+              <li>
+                <i class="ph ph-discord-logo"></i>
+                <a href="#">#night-shift | Discord</a>
+              </li>
+              <li>
+                <i class="ph ph-instagram-logo"></i>
+                <a href="#">@newprompt_nightshift</a>
+              </li>
+            </ul>
+          </article>
+        </div>
+        <div class="footer__meta">
+          <p>&copy; <span data-year></span> NewPrompt Night Shift. Wszelkie prawa zastrzeżone.</p>
+          <span>Made after dark in Warsaw.</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
